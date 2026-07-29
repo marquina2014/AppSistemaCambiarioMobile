@@ -12,7 +12,8 @@ import {
     StyleSheet,
     Text,
     TextProps,
-    TextStyle
+    TextStyle,
+    StyleProp
 } from "react-native";
 
 import Theme from "../theme/theme";
@@ -33,7 +34,7 @@ interface AppTextProps extends TextProps {
 
     color?: string;
 
-    style?: TextStyle;
+    style?: StyleProp<TextStyle>;
 
 }
 
