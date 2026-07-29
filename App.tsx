@@ -1,20 +1,27 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Text } from 'react-native';
+import AppScreen from './src/components/AppScreen';
+import Theme from './src/theme/theme';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Hola mundo!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <AppScreen>
+
+            <StatusBar
+                style="light"
+                backgroundColor={Theme.colors.background}
+            />
+
+            <Text
+                style={{
+                    color: Theme.colors.text
+                }}
+            >
+                Casa de Cambio 🚀
+            </Text>
+
+        </AppScreen>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+
