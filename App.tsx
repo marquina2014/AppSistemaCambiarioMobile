@@ -1,27 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { Text } from 'react-native';
-import AppScreen from './src/components/AppScreen';
-import Theme from './src/theme/theme';
+import { StatusBar } from "expo-status-bar";
+
+import LoginScreen from "./src/screens/Login/LoginScreen";
+import Theme from "./src/theme/theme";
+import AppFooter from "./src/components/AppFooter/AppFooter";
+import HomeScreen from "./src/screens/Home/HomeScreen";
 
 export default function App() {
-  return (
-    <AppScreen>
-
-            <StatusBar
-                style="light"
-                backgroundColor={Theme.colors.background}
-            />
-
-            <Text
-                style={{
-                    color: Theme.colors.text
-                }}
-            >
-                Casa de Cambio 🚀
-            </Text>
-
-        </AppScreen>
-  );
+    return <HomeScreen />;
+    //return <AppFooter/>;
 }
-
-

@@ -2,22 +2,24 @@
  * ===========================================================
  * AppScreen.tsx
  * -----------------------------------------------------------
- * Contenedor base de todas las pantallas de la aplicación.
+ * Contenedor base de todas las pantallas.
  *
- * Proporciona:
- * - Safe Area.
- * - Fondo oficial.
- * - Padding configurable.
+ * Responsabilidades:
+ * • Safe Area superior.
+ * • Fondo de la aplicación.
+ * • Ocupar toda la pantalla.
  * ===========================================================
  */
 
 import React from "react";
 import {
-    SafeAreaViewBase,
+    StyleProp,
     StyleSheet,
     View,
     ViewStyle
 } from "react-native";
+
+import { SafeAreaView } from "react-native-safe-area-context";
 
 import Theme from "../theme/theme";
 
@@ -25,9 +27,7 @@ interface AppScreenProps {
 
     children: React.ReactNode;
 
-    padding?: boolean;
-
-    style?: ViewStyle;
+    style?: StyleProp<ViewStyle>;
 
 }
 
@@ -35,20 +35,20 @@ export default function AppScreen({
 
     children,
 
-    padding = true,
-
     style
 
 }: AppScreenProps) {
 
     return (
 
-        <SafeAreaViewBase style={styles.safeArea}>
+        <SafeAreaView
+            style={styles.safeArea}
+            edges={["top"]}
+        >
 
             <View
                 style={[
                     styles.container,
-                    padding && styles.padding,
                     style
                 ]}
             >
@@ -57,7 +57,7 @@ export default function AppScreen({
 
             </View>
 
-        </SafeAreaViewBase>
+        </SafeAreaView>
 
     );
 
@@ -78,12 +78,6 @@ const styles = StyleSheet.create({
         flex: 1,
 
         backgroundColor: Theme.colors.background
-
-    },
-
-    padding: {
-
-        paddingHorizontal: Theme.spacing.xxl
 
     }
 
