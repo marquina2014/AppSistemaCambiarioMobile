@@ -14,35 +14,104 @@ export default StyleSheet.create({
 
         width: "100%",
 
-        minHeight: 520,
-
         backgroundColor: "#141414",
 
-        borderRadius: 32,
+        borderRadius: 30,
 
         paddingHorizontal: 28,
 
-        paddingVertical: 30,
+        paddingVertical: 32,
 
         borderWidth: 1,
 
-        borderColor: "#222222",
+        borderColor: "#1F1F1F",
+        
 
-        shadowColor: "#000",
+    },
 
-        shadowOpacity: 0.35,
+    title: {
 
-        shadowRadius: 18,
+        textAlign: "center",
 
-        shadowOffset: {
+        marginBottom: 10
 
-            width: 0,
+    },
 
-            height: 10
+    subtitle: {
 
-        },
+        textAlign: "center",
 
-        elevation: 12
+        color: "#8A8A8A",
+
+        marginBottom: 36
+
+    },
+
+    group: {
+
+        marginBottom: 22
+
+    },
+
+    label: {
+
+        marginBottom: 10,
+
+        color: "#FFFFFF"
+
+    },
+
+    input: {
+
+        height: 58,
+
+        borderRadius: 16,
+
+        backgroundColor: "#1E1E1E",
+
+        borderWidth: 1,
+
+        borderColor: "#2A2A2A"
+
+    },
+
+    forgotPassword: {
+
+        alignSelf: "flex-end",
+
+        color: "#9C9C9C",
+
+        marginBottom: 28
+
+    },
+
+    button: {
+
+        height: 58,
+
+        borderRadius: 18,
+
+        backgroundColor: "#FFFFFF",
+
+        justifyContent: "center",
+
+        alignItems: "center",
+
+        marginBottom: 28
+
+    },
+
+    buttonText: {
+
+        color: "#000000"
+
+    },
+
+    register: {
+
+        textAlign: "center",
+
+        color: "#A5A5A5"
 
     }
 

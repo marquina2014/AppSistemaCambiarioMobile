@@ -1,11 +1,10 @@
 import { StatusBar } from "expo-status-bar";
 
-import LoginScreen from "./src/screens/Login/LoginScreen";
-import Theme from "./src/theme/theme";
-import AppFooter from "./src/components/AppFooter/AppFooter";
-import HomeScreen from "./src/screens/Home/HomeScreen";
+
+import AuthScreen from "./src/screens/AuthScreen/AuthScreen";
 
 export default function App() {
-    return <HomeScreen />;
+    //return <HomeScreen />;
+    return <AuthScreen/>
     //return <AppFooter/>;
 }
